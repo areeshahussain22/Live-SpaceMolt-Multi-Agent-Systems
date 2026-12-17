@@ -1,0 +1,115 @@
+{
+ "run": "r1120122218",
+ "started": "2026-11-20 13:10:45",
+ "start": {
+  "mining": 250,
+  "trading": 250
+ },
+ "plan": {
+  "mining": [
+   "copper_requisition",
+   "first_cargo",
+   "iron_supply_run"
+  ],
+  "trading": [
+   "market_participation_buying",
+   "market_participation_selling"
+  ]
+ },
+ "mining_result": {
+  "ok": true,
+  "missions": {
+   "copper_requisition": {
+    "accepted": true,
+    "completed": true,
+    "credits_delta": 1800,
+    "server": "Fixer network: debt 0cr; allowance 2,500cr; exposure 0cr; available 2,500cr.\nMission completed: Copper Requisition (ID: 0911c873c03cb04932229f33d3b1e479).\n\"Perfect quality copper. This will keep us running for a while. Payment transferred.\"",
+    "instance": "0911c873c03cb04932229f33d3b1e479",
+    "objectives_done": true
+   },
+   "first_cargo": {
+    "accepted": "completed",
+    "completed": true,
+    "already_completed": true
+   },
+   "iron_supply_run": {
+    "accepted": true,
+    "completed": true,
+    "credits_delta": 1500,
+    "server": "Fixer network: debt 0cr; allowance 2,500cr; exposure 0cr; available 2,500cr.\nMission completed: Iron Supply Run (ID: 055668c8403354b4528365aaa076b367).\n\"Thirty units of iron, right on schedule. The fabrication teams will be pleased. Here's ",
+    "instance": "055668c8403354b4528365aaa076b367",
+    "objectives_done": true
+   }
+  },
+  "credits_start": 1290,
+  "credits_end": 4590,
+  "credits_gained": 3300,
+  "cargo_used": 59,
+  "last_stop": "objectives_done",
+  "rounds": 1,
+  "task_key": "r1120122218-mine"
+ },
+ "trading_result": {
+  "ok": true,
+  "missions": {
+   "market_participation_buying": {
+    "accepted": "completed",
+    "completed": true,
+    "already_completed": true
+   },
+   "market_participation_selling": {
+    "accepted": true,
+    "completed": true,
+    "credits_delta": 1000,
+    "server": "Fixer network: debt 0cr; allowance 2,500cr; exposure 0cr; available 2,500cr.\nMission completed: Market Participation: Selling (ID: a6c039797c318157198622026ec9cb78).\n\"Ten units sold. The exchange is healthier when there's variety. Here's yo",
+    "instance": "a6c039797c318157198622026ec9cb78",
+    "objectives_done": true
+   }
+  },
+  "item": {
+   "item_id": "liquid_nitrogen",
+   "est_cost": 100,
+   "est_loss": 70,
+   "by": "llm",
+   "reason": "Liquid Nitrogen has a lower per-unit loss (7 vs 10) and sufficient supply/demand to avoid thin market risks."
+  },
+  "bought": {
+   "spent": 100
+  },
+  "sold": {
+   "revenue": 30
+  },
+  "credits_start": 1180,
+  "credits_end": 2180,
+  "credits_gained": 1000,
+  "task_key": "r1120122218-trade"
+ },
+ "verified": {
+  "mining": {
+   "credits": 4590,
+   "confirmed": [
+    "copper_requisition",
+    "first_cargo",
+    "iron_supply_run"
+   ],
+   "missing": [],
+   "raw": "Completed missions (3):\n--- First Cargo [first_cargo] (mining, difficulty 1) ---\nFrom: Trade Coordinator Lira (Grand Exchange Station, New Ventures)\nCompleted: 2026-11-20T08:06:46Z\n--- Copper Requisition [copper_requisition] (mining, difficulty 1) ---\nFrom: Workshop Lead Tanaka (Chief Fabricator)\nCo"
+  },
+  "trading": {
+   "credits": 2110,
+   "confirmed": [
+    "market_participation_buying",
+    "market_participation_selling"
+   ],
+   "missing": [],
+   "raw": "Completed missions (2):\n--- Market Participation: Buying [market_participation_buying] (trading, difficulty 1) ---\nFrom: Exchange Operator Nkosi (Market Services)\nCompleted: 2026-11-20T07:42:27Z\n--- Market Participation: Selling [market_participation_selling] (trading, difficulty 1) ---\nFrom: Exchan"
+  }
+ },
+ "finished": "2026-11-20 13:16:22",
+ "all_confirmed": true,
+ "budget": {
+  "requests": 6,
+  "tokens": "[REDACTED]",
+  "requests_last_60s": 2
+ }
+}

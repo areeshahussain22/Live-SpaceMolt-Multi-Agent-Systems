@@ -1,0 +1,29 @@
+[EVENT] 2026-11-20T10:23:40.674511+00:00 stats mcp.login task=stats
+[EVENT] 2026-11-20T10:23:40.976093+00:00 stats mcp.call task=stats
+AI26-G24-A: AI26-G24-A [nebula] | 4,590cr | Home: grand_exchange_station || earned:4,340cr, mined:119, trades:1, explored:1, distance:29 AU, playtime:5160s
+[EVENT] 2026-11-20T10:23:43.866919+00:00 stats mcp.login task=stats
+[EVENT] 2026-11-20T10:23:44.156409+00:00 stats mcp.call task=stats
+AI26-G24-B: AI26-G24-B [nebula] | 2,110cr | Home: grand_exchange_station || earned:2,060cr, spent:200cr, trades:4, explored:1, playtime:2280s
+SUM {'earned': 6400, 'ore': 119, 'trades': 5, 'systems': 2, 'distance': 29, 'playtime': 7440, 'spent': 200}
+{'earned': 6400, 'spent': 200, 'ore': 119, 'trades': 5, 'exchange_sales': 0, 'distance': 29, 'systems': 2}
+{
+ "platform_stats": {
+  "earned": 6400,
+  "spent": 200,
+  "ore": 119,
+  "trades": 5,
+  "exchange_sales": 0,
+  "distance": 29,
+  "systems": 2
+ },
+ "productive_activity_gate": true,
+ "component_marks": {
+  "Credits earned": 8,
+  "Ore mined": 4,
+  "Trade or exchange sale": 4,
+  "Systems explored": 3,
+  "Controlled spending": 3,
+  "Travel efficiency": 3
+ },
+ "competition_marks_out_of_25": 25
+}
